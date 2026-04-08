@@ -1,0 +1,3 @@
+show r/ s
+config > service password-encry
+config > banner motd ##
